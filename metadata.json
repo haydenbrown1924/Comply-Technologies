@@ -1,0 +1,8 @@
+
+{
+  "name": "ComplyTech Capability Platform",
+  "description": "A comprehensive industrial operations management platform featuring quoting, job scoping, labor management, and intelligent asset lifecycle tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
